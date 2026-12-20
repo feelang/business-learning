@@ -1,0 +1,19 @@
+---
+layout: default
+title: 商业学习
+---
+<h1>{{ site.title | escape }}</h1>
+<p class="intro">{{ site.description | escape }}</p>
+{% assign years = site.posts | group_by_exp: 'post', 'post.date | date: "%Y"' %}
+{% for year in years %}
+<section>
+  <h2>{{ year.name }}</h2>
+  <ul class="posts">
+    {% for post in year.items %}
+    <li><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%m-%d' }}</time><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="intro">学习笔记将在这里陆续更新。</p>
+{% endfor %}

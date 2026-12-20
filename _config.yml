@@ -1,0 +1,19 @@
+title: 商业学习
+description: 学习商业知识，记录读书笔记与案例分析。
+lang: zh-CN
+url: https://feelang.github.io
+baseurl: /business-learning
+timezone: Asia/Shanghai
+markdown: kramdown
+permalink: /:year/:month/:day/:title.html
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
