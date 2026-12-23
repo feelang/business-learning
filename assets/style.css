@@ -10,7 +10,7 @@ body { max-width: 740px; margin: 0 auto; padding: 24px 24px 64px; }
 a { color: #285ba4; text-underline-offset: .2em; }
 a:hover { color: #183d77; }
 header { border-bottom: 1px solid #c6d6ec; padding-bottom: 16px; font-size: .9rem; }
-header nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+header nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 header a { text-decoration: none; font-weight: 600; }
 main { padding-top: 32px; }
 h1 { color: #193a68; font-size: clamp(1.65rem, 5vw, 2.15rem); line-height: 1.4; margin: 0 0 16px; }
